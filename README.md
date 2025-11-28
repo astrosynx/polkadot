@@ -26,8 +26,8 @@ Short, practical notes based on real infrastructure incidents:
 • CPU / IO saturation under load  
 
 These insights help DN candidates and node operators understand how the network behaves under stress.
-
-🔗 **GitHub:** https://github.com/astrosynx/polkadot
+  
+👉 https://github.com/astrosynx/polkadot/blob/main/docs/weekly-infra-insights.md
 
 ---
 
